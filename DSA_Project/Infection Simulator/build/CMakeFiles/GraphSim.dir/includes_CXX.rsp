@@ -1,0 +1,1 @@
+-I"D:/Projects/DSA_Project/Infection Simulator/src" -I"D:/Projects/DSA_Project/Infection Simulator/src/core" -I"D:/Projects/DSA_Project/Infection Simulator/src/utils" -I"D:/Projects/DSA_Project/Infection Simulator/src/models" -I"D:/Projects/DSA_Project/Infection Simulator/src/simulation" -I"D:/Projects/DSA_Project/Infection Simulator/src/ui" -isystem "C:/SFML-3.0.2/include"

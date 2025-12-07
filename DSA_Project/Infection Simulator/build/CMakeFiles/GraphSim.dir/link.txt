@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\GraphSim.dir/objects.a
+C:\mingw64\bin\ar.exe qc CMakeFiles\GraphSim.dir/objects.a @CMakeFiles\GraphSim.dir\objects1.rsp
+C:\mingw64\bin\c++.exe -Wl,--whole-archive CMakeFiles\GraphSim.dir/objects.a -Wl,--no-whole-archive -o GraphSim.exe -Wl,--out-implib,libGraphSim.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\GraphSim.dir\linkLibs.rsp
